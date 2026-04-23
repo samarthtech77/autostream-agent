@@ -1,0 +1,47 @@
+================ AUTO STREAM AGENT DEMO ================
+
+[GREETING]
+You: Hi
+Agent: Hello! Welcome to AutoStream. How can I help you today?
+
+[INQUIRY]
+You: What are your pricing plans?
+Agent: Pricing Plans:
+- Basic: $29/month, 10 videos/month, 720p
+- Pro: $79/month, unlimited videos, 4K, AI captions
+
+[INTENT SHIFT]
+You: That sounds good
+Agent: Glad to hear that! Let me know if you'd like help getting started.
+
+You: I want the Pro plan
+Agent: Great! Let's get you set up. What is your name?
+
+[INPUT VALIDATION]
+You: 
+Agent: Could you please provide your name?
+
+You: Alice
+Agent: Nice to meet you, Alice! What is your email address?
+
+You: alice.com
+Agent: That doesn't look like a valid email. Please enter a valid email address.
+
+You: alice@example.com
+Agent: Thanks! Lastly, what platform do you primarily create content for?
+
+You: YouTube
+
+[TOOL EXECUTION]
+🎉 Lead captured successfully:
+Name: Alice
+Email: alice@example.com
+Platform: YouTube
+
+Agent: Your information has been successfully collected. Our team will contact you shortly.
+
+[STATE HANDLING]
+You: I want to subscribe again
+Agent: We've already captured your details. Our team will reach out to you soon.
+
+========================================================
